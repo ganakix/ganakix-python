@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ganakix"
+version = "0.1.0"
+description = "A thin Python client for the Ganakix astrology API: one method per route, no dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ganakix" }]
+requires-python = ">=3.8"
+dependencies = []
+classifiers = ["Private :: Do Not Upload"]
+
+[tool.setuptools]
+packages = ["ganakix"]

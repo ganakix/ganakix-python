@@ -1,0 +1,44 @@
+# ganakix (Python)
+
+A thin client for the Ganakix astrology API: one method per route, standard
+library only.
+
+> Preview release, version 0.1.0.
+
+## Quickstart
+
+```python
+import os
+from ganakix import Client, GanakixError
+
+client = Client(os.environ["GANAKIX_API_KEY"])
+
+try:
+    reply = client.panchanga({
+        "datetime_utc": "2024-06-15T04:00:00Z",
+        "latitude": 51.5074,
+        "longitude": -0.1278,
+        "timezone": "Europe/London",
+    })
+    print(reply["data"])
+except GanakixError as e:
+    print(e.status, e.code, e.request_id)
+```
+
+POST routes take the request body as a dict; GET routes take their path and
+query parameters as arguments. Every method also takes `request_id=`. It
+returns the API's reply as sent: `success`, `version`, `request_id`,
+`timestamp` and `data`.
+
+- `base_url`: defaults to `https://api.ganakix.com/v1`.
+- `timeout`: seconds, default 30.
+- `transport`: your own function, for tests or another HTTP library.
+
+Any reply outside 2xx raises `GanakixError` with `status`, `code`,
+`request_id` and the parsed `body`.
+
+## Develop
+
+```sh
+python -m unittest discover -s tests
+```
