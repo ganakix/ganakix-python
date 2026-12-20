@@ -5,6 +5,15 @@ library only.
 
 > Preview release, version 0.1.0.
 
+## Install
+
+From GitHub, until the package is on PyPI:
+
+```sh
+pip install git+https://github.com/ganakix/ganakix-python
+# or: uv add git+https://github.com/ganakix/ganakix-python
+```
+
 ## Quickstart
 
 ```python
