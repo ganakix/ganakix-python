@@ -12,5 +12,10 @@ authors = [{ name = "Ganakix" }]
 requires-python = ">=3.8"
 dependencies = []
 
+[project.urls]
+Homepage = "https://ganakix.com"
+Repository = "https://github.com/ganakix/ganakix-python"
+Changelog = "https://github.com/ganakix/ganakix-python/blob/main/CHANGELOG.md"
+
 [tool.setuptools]
 packages = ["ganakix"]
