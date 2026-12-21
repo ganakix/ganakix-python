@@ -7,7 +7,14 @@ library only.
 
 ## Install
 
-From GitHub, until the package is on PyPI:
+From PyPI ([ganakix](https://pypi.org/project/ganakix/)):
+
+```sh
+pip install ganakix
+# or: uv add ganakix
+```
+
+Or from GitHub:
 
 ```sh
 pip install git+https://github.com/ganakix/ganakix-python
