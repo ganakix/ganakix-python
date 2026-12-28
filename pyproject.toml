@@ -4,11 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ganakix"
-version = "0.1.0"
+version = "0.1.1"
 description = "A thin Python client for the Ganakix astrology API: one method per route, no dependencies."
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Ganakix" }]
+keywords = ["astrology", "vedic-astrology", "panchang", "kundli", "horoscope", "numerology", "tarot"]
 requires-python = ">=3.8"
 dependencies = []
 

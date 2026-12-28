@@ -14,7 +14,7 @@ from typing import Any, Callable, Dict, Mapping, Optional, Tuple
 from ._operations import Operations
 
 DEFAULT_BASE_URL = "https://api.ganakix.com/v1"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 
 # (method, url, headers, body bytes or None, timeout) -> (status, headers, body bytes)
 Transport = Callable[[str, str, Mapping[str, str], Optional[bytes], float], Tuple[int, Mapping[str, str], bytes]]
